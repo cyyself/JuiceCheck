@@ -1,0 +1,6 @@
+{
+  "platforms": ["android"],
+  "android": {
+    "modules": ["name.cyyself.juicecheck.usbhid.UsbHidModule"]
+  }
+}
