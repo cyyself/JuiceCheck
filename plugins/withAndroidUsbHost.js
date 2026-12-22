@@ -1,4 +1,8 @@
-const { withAndroidManifest, withDangerousMod } = require('expo/config-plugins');
+const {
+  withAndroidManifest,
+  withDangerousMod,
+  withGradleProperties,
+} = require('expo/config-plugins');
 const fs = require('fs');
 const path = require('path');
 
@@ -94,6 +98,23 @@ function withAndroidUsbHost(config) {
       }
     }
 
+    return mod;
+  });
+
+  // Target arm64-v8a only (cuts universal APK from ~65 MB down to ~19 MB)
+  config = withGradleProperties(config, (mod) => {
+    const existing = mod.modResults.find(
+      (item) => item.type === 'property' && item.key === 'reactNativeArchitectures'
+    );
+    if (existing) {
+      existing.value = 'arm64-v8a';
+    } else {
+      mod.modResults.push({
+        type: 'property',
+        key: 'reactNativeArchitectures',
+        value: 'arm64-v8a',
+      });
+    }
     return mod;
   });
 
