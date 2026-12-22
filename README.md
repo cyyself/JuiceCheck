@@ -9,19 +9,21 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/cyyself/JuiceCheck">github.com/cyyself/JuiceCheck</a> ·
-  <a href="https://github.com/cyyself/JuiceCheck/releases/latest">Download Latest APK</a>
+  <a href="https://juicecheck.gh.cyyself.name">Web App (WebHID)</a> ·
+  <a href="https://github.com/cyyself/JuiceCheck/releases/latest">Download Android APK</a> ·
+  <a href="https://github.com/cyyself/JuiceCheck">GitHub</a>
 </p>
 
 ---
 
-## Download (Android APK)
+## Use Online or Download
 
-1. Go to the [**GitHub Releases**](https://github.com/cyyself/JuiceCheck/releases/latest) page.
-2. Under **Assets**, download `JuiceCheck-v*.apk`.
-3. Open the downloaded `.apk` file on your Android phone and allow installing from your browser/file manager if prompted.
+- **Web (Desktop Chrome / Edge / Opera & Android 17+ Chrome):** Open [**juicecheck.gh.cyyself.name**](https://juicecheck.gh.cyyself.name) directly in your browser (uses WebHID, no install needed).
+- **Android App (Android 6–17+):**
+  1. Go to [**GitHub Releases**](https://github.com/cyyself/JuiceCheck/releases/latest) and download `JuiceCheck-v*.apk` under **Assets**.
+  2. Open the `.apk` on your Android phone to install (supports USB-C auto-connect & live status bar percentage icon).
 
-*(For bleeding-edge builds from the latest commit, open the [**Actions**](https://github.com/cyyself/JuiceCheck/actions/workflows/build-android.yml) tab, select the latest successful **Build Android APK** run, and download the APK under **Artifacts**.)*
+*(For bleeding-edge APK builds, check [**Actions**](https://github.com/cyyself/JuiceCheck/actions/workflows/build-android.yml) → latest run → **Artifacts**.)*
 
 ---
 
