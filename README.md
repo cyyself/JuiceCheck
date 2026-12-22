@@ -9,8 +9,19 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/cyyself/JuiceCheck">github.com/cyyself/JuiceCheck</a>
+  <a href="https://github.com/cyyself/JuiceCheck">github.com/cyyself/JuiceCheck</a> ·
+  <a href="https://github.com/cyyself/JuiceCheck/releases/latest">Download Latest APK</a>
 </p>
+
+---
+
+## Download (Android APK)
+
+1. Go to the [**GitHub Releases**](https://github.com/cyyself/JuiceCheck/releases/latest) page.
+2. Under **Assets**, download `JuiceCheck-v*.apk`.
+3. Open the downloaded `.apk` file on your Android phone and allow installing from your browser/file manager if prompted.
+
+*(For bleeding-edge builds from the latest commit, open the [**Actions**](https://github.com/cyyself/JuiceCheck/actions/workflows/build-android.yml) tab, select the latest successful **Build Android APK** run, and download the APK under **Artifacts**.)*
 
 ---
 
